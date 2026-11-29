@@ -20,3 +20,9 @@ Microsoft Project is excellent for detailed scheduling and managing complex proj
 
 ## My Experience
 As a Project Management Co-op at Cummins, I work with engineering teams to monitor project timelines and coordinate activities involving prototype purchasing, supplier deliveries, and laboratory testing. Many of these activities depend on one another. For example, testing cannot begin until the required prototype components have arrived and are ready. Microsoft Project would help me organize these dependencies and identify potential scheduling problems. I have experience working with Gantt charts and tracking project milestones, so this tool connects directly to my responsibilities. I believe it would be especially useful for managing larger engineering projects with strict deadlines.
+
+## Gantt Chart Example
+
+A Gantt chart shows tasks on a timeline so you can see what's happening and when.
+
+![[gantt-chart.png]]

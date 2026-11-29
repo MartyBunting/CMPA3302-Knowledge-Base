@@ -23,3 +23,9 @@ Smartsheet is easy to navigate, supports team collaboration, and provides useful
 
 ## My Experience
 As a Project Management Co-op at Cummins, I help coordinate engineering projects, monitor deadlines, and track action items. I also work with prototype purchasing, supplier communication, and testing schedules. Smartsheet would be useful for organizing these responsibilities in one location. I could use it to track prototype delivery dates, assign action items, and monitor project milestones. My experience creating Power BI dashboards has also shown me how important organized data is when communicating project progress to leadership.
+
+## Smartsheet Help Center
+
+The Smartsheet Help Center has guides and how-to articles for learning the tool.
+
+![[smartsheet-help-center.pdf]]
