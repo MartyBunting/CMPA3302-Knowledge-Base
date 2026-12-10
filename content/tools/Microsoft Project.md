@@ -1,3 +1,9 @@
+---
+title: Microsoft Project
+date: 2026-11-22
+tags:
+  - tools
+---
 
 ## Overview
 Microsoft Project is a project management application used to create schedules, organize resources, and monitor project progress. It is particularly useful for larger projects that involve multiple tasks, deadlines, and dependencies.
@@ -26,3 +32,6 @@ As a Project Management Co-op at Cummins, I work with engineering teams to monit
 A Gantt chart shows tasks on a timeline so you can see what's happening and when.
 
 ![[gantt-chart.png]]
+
+## Sources
+- Microsoft Project plans and pricing. See [[references]].

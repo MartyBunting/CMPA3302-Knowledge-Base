@@ -1,3 +1,9 @@
+---
+title: Jira
+date: 2026-11-22
+tags:
+  - tools
+---
 
 ## Overview
 Jira is a project management and issue tracking platform commonly used by software development and IT teams. It helps organizations manage technical tasks, monitor progress, and organize work using Agile project management methods.
@@ -21,3 +27,6 @@ Jira is excellent for technical projects, tracking issues, and managing software
 
 ## My Experience
 Before working at Cummins, I completed an IT internship at the Michigan Health Information Network, where I worked with Jira tickets involving technical support and system administration. This experience helped me understand how tracking issues improves organization and accountability. At Cummins, I also developed an AI application called SAFE-REQ to assist with reviewing functional safety requirements. Jira would be useful for managing development tasks, documenting bugs, and tracking improvements to this application. My experience has shown me that organized task tracking is important for both IT operations and technical project management.
+
+## Sources
+- Atlassian Jira and Atlassian's Kanban guide. See [[references]].

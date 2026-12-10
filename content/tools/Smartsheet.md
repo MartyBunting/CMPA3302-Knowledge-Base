@@ -1,3 +1,9 @@
+---
+title: Smartsheet
+date: 2026-11-22
+tags:
+  - tools
+---
 
 ## Overview
 Smartsheet is a project management platform that helps teams organize tasks, track deadlines, and monitor project progress. It combines spreadsheet functionality with project management features, making it useful for managing multiple activities. It is often compared to [[Monday|Monday.com]] and [[Microsoft Project]].
@@ -29,3 +35,6 @@ As a Project Management Co-op at Cummins, I help coordinate engineering projects
 The Smartsheet Help Center has guides and how-to articles for learning the tool.
 
 ![[smartsheet-help-center.pdf]]
+
+## Sources
+- Smartsheet official website. See [[references]].

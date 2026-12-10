@@ -1,50 +1,68 @@
 ---
-title: Template for Knowledge Base Docs Websites
+title: Program & Project Management Knowledge Base
+date: 2026-12-10
 ---
-## The index page
 
-This is the index page (`content/index.md`) of your knowledge base docs. It serves as the home page for your website.
+Welcome! This knowledge base is a guide to the basics of **program and project management**. It covers how projects are planned, scheduled, budgeted, protected from risk, communicated, and managed with software tools.
 
-## Editing pages
+I built this site for CMPA3302 while working as a Project Management Co-op at Cummins, so many pages include a **My Experience** section that connects the topic to real work.
 
-You can edit this index page by opening the `content/index.md` file (found in the `content/` folder) in a Markdown-specific app or any text editor. 
+## How This Site Is Organized
+The site is split into six main categories. Each one follows the life of a project, from planning to the tools used along the way.
 
-For many people, editing Markdown files with user-friendly interfaces, linking, themes, and 
+| Category | What It Covers |
+| --- | --- |
+| [[planning/index\|Planning]] | Defining scope, goals, tasks, and stakeholders |
+| [[scheduling/index\|Scheduling]] | Building timelines and tracking deadlines |
+| [[budgeting/index\|Budgeting]] | Estimating and tracking project costs |
+| [[risk-management/index\|Risk Management]] | Identifying and responding to risks |
+| [[communication/index\|Communication]] | Keeping stakeholders informed |
+| [[tools/index\|Tools]] | Software used to manage projects |
 
-### Obsidian (free)
+## New to Project Management? Start Here
+If you're not sure where to begin, try reading these pages in order:
 
-Using [Obsidian](https://obsidian.md/) is recommended for writing/editing/creating Markdown files and building your knowledge base. It's free, has a user-friendly Markdown editing interface, and supports a variety of customizations and plugins. Obsidian's default theme and settings are recommended for beginners.
+1. [[Project Scope Statement]]: what the project will and won't do
+2. [[Work Breakdown Structure]]: breaking the work into pieces
+3. [[Gantt Charts]]: putting the work on a timeline
+4. [[Risk Register]]: planning for what could go wrong
+5. [[Status Reports]]: keeping everyone updated
 
-Link: [https://obsidian.md/](https://obsidian.md/)
+## All Pages
 
-### Visual Studio Code (free)
+### Planning
+- [[Project Scope Statement]]
+- [[Work Breakdown Structure]]
+- [[SMART Goals]]
+- [[Stakeholder Analysis]]
 
-Visual Studio Code (vscode) is a popular free and open source code editor.
+### Scheduling
+- [[Gantt Charts]]
+- [[Critical Path Method]]
+- [[Milestones]]
 
-Installing the [Markdown All in One](https://github.com/yzhang-gh/vscode-markdown) extension is highly recommended for vscode: it adds helpful Markdown features in addition to the built-in vscode Markdown support.
+### Budgeting
+- [[Cost Estimating]]
+- [[Budget Tracking]]
 
-Link: [https://code.visualstudio.com/](https://code.visualstudio.com/)
+### Risk Management
+- [[Risk Register]]
+- [[Risk Response Strategies]]
+- [[Risks vs Issues]]
 
-### iA Writer (paid)
+### Communication
+- [[Communication Plan]]
+- [[RACI Chart]]
+- [[Status Reports]]
+- [[Project Kickoff Meeting]]
 
-iA Writer is a professional tool for writing documents using Markdown. It is a popular choice for serious writers wanting a distraction-free and high-quality writing and editing experience.
-
-Link: [https://ia.net/writer](https://ia.net/writer)
-
-### Text editors (free or paid)
-
-You can use any text editor capable of opening and editing Markdown files. 
+### Tools
+- [[Smartsheet]]
+- [[Monday|Monday.com]]
+- [[Microsoft Project]]
+- [[Jira]]
+- [[Choosing a PM Tool]]
 
 ---
-## Adding new pages
 
-You can add more pages to your website by adding more Markdown files to the `content/` folder. Take a look at [[Example doc 01]] to learn more.
-
-## Main Categories
-
-- [[planning/index|Planning]]
-- [[scheduling/index|Scheduling]]
-- [[budgeting/index|Budgeting]]
-- [[risk-management/index|Risk Management]]
-- [[communication/index|Communication]]
-- [[tools/index|Tools]]
+**More:** [[about|About this site]] · [[references|References]]
